@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b14">
+
+  <title>Happy New Year Eshuu</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&family=Caveat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- WELCOME SECTION -->
+  <header class="hero" id="home">
+  
+<video
+    class="fireworks-video"
+    id="fireworksVideo"
+    playsinline
+    preload="auto"
+>
+    <source
+        src="assets/videos/fireworks.mp4"
+        type="video/mp4"
+    >
+    Your browser does not support video playback.
+</video>
+  
+    <div class="hero-overlay"></div>
+    <div class="hero-vignette"></div>
+
+    <div class="intro-controls" id="introControls">
+      <button id="startIntro" class="intro-button">
+        Start Surprise
+      </button>
+    </div>
+
+    <div class="welcome-text" id="welcomeText">
+      <h1>Happy New Year</h1>
+      <p>Eshuu</p>
+    </div>
+
+    <button class="skip-button" id="skipIntro">
+      Skip Intro
+    </button>
+
+    <button class="replay-button" id="replayIntro" hidden>
+      Replay Intro
+    </button>
+
+    <div class="scroll-hint" id="scrollHint">
+      <span>SCROLL TO CONTINUE</span>
+      <span class="scroll-arrow">↓</span>
+    </div>
+
+  </header> 
+
+  
+    <!-- SPECIAL VIDEO SECTION -->
+    <section class="special-video-section section" id="specialVideo">
+
+      <div class="section-label">
+        A LITTLE SURPRISE FOR YOU
+      </div>
+
+      <h2 class="section-title">
+        A Special Moment
+      </h2>
+
+      <p class="section-description">
+        Before you read my letter, watch this little surprise.
+      </p>
+
+      <div class="special-video-frame">
+
+        <div class="video-decoration video-decoration-top">
+          ✦ A MOMENT FOR YOU ✦
+        </div>
+
+        <video
+          id="specialVideoPlayer"
+          class="special-video"
+          controls
+          playsinline
+          preload="metadata"
+        >
+          <source
+            src="assets/videos/special-video.mp4"
+            type="video/mp4"
+          >
+
+          Your browser does not support video playback.
+        </video>
+
+        <div class="video-caption">
+          A little memory, just for you ♡
+        </div>
+
+      </div>
+
+      <div class="video-continue">
+        <span>WHEN YOU ARE READY</span>
+        <div>↓</div>
+      </div>
+
+    </section>
+
+
+
+  <!-- PERSONAL LETTER SECTION -->
+  <main>
+  
+    <section class="message-section section" id="message">
+
+      <div class="section-label">A LITTLE LETTER FOR YOU</div>
+
+      <h2 class="section-title">
+        A Few Words From My Heart
+      </h2>
+
+      <div class="scrapbook-wrap">
+
+        <!-- Floating Decorations -->
+        <img
+          src="assets/images/butterfly.png"
+          class="sticker butterfly-sticker"
+          alt=""
+        >
+
+        <img
+          src="assets/images/clover.png"
+          class="sticker clover-sticker"
+          alt=""
+        >
+
+        <img
+          src="assets/images/flower-doodle.png"
+          class="sticker doodle-sticker"
+          alt=""
+        >
+
+        <!-- Main Letter Paper -->
+        <article class="letter-card">
+
+          <div class="paper-top">
+
+            <div class="letter-heading">
+              To You
+              <span>♥</span>
+            </div>
+
+            <div class="heading-underline"></div>
+
+            <img
+              src="assets/images/envelope.png"
+              class="envelope-sticker"
+              alt="Cute heart envelope"
+            >
+
+          </div>
+
+
+          <div class="letter-content">
+
+            <p>
+              You are one of the most beautiful parts of my life.
+              <span class="tiny-heart">♥</span>
+            </p>
+
+            <p>
+              Having you beside me makes even ordinary days
+              feel special.
+              <span class="tiny-heart">♥</span>
+            </p>
+
+            <p>
+              I may not always know how to express my feelings,
+              but please know that you mean more to me than
+              words can explain.
+              <span class="tiny-heart">♥</span>
+            </p>
+
+            <p>
+              I'm grateful for every moment, every conversation,
+              and every little memory we share.
+            </p>
+
+          </div>
+
+
+          <div class="letter-divider">
+            <span>• • •</span>
+            <span class="divider-heart">♥</span>
+            <span>• • •</span>
+          </div>
+
+
+          <div class="special-note">
+            Let's choose each other,
+            always. Today, Tomorrow
+            and always.
+            <span>♥</span>
+          </div>
+
+
+          <div class="letter-signature">
+            With love,
+            <span>Din</span>
+          </div>
+
+
+          <!-- Bottom Decorations -->
+          <img
+            src="assets/images/pink-bouquet.png"
+            class="sticker bouquet-sticker"
+            alt="Pink flower bouquet"
+          >
+
+          <img
+            src="assets/images/heart-balloons.png"
+            class="sticker balloon-sticker"
+            alt="Heart balloons"
+          >
+
+          <img
+            src="assets/images/flower-character.png"
+            class="sticker character-sticker"
+            alt="Cute flower character"
+          >
+
+          <div class="paper-bottom-text">
+            Made with a little extra love ♡
+          </div>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+   
+<!-- MUSIC COLLECTION -->
+<section class="song-section section" id="song">
+
+  <div class="section-label">A LITTLE MUSIC COLLECTION</div>
+
+  <h2 class="section-title">My Voice, My Songs</h2>
+
+  <p class="section-description">
+    Three little songs, specially selected for you.
+  </p>
+
+  <!-- Scrollable Song Collection -->
+  <div class="song-collection">
+
+    <button class="song-item selected"
+      data-song="assets/audio/song-1.mp3"
+      data-title="Song One"
+      data-artist="Performed by Din"
+      data-number="01">
+
+      <div class="song-cover cover-one">
+        <span>01</span>
+        <div class="cover-symbol">♫</div>
+      </div>
+
+      <div class="song-details">
+        <h3>Song One</h3>
+        <p>Performed by Din</p>
+      </div>
+
+      <span class="select-indicator">NOW SELECTED</span>
+    </button>
+
+
+    <button class="song-item"
+      data-song="assets/audio/song-2.mp3"
+      data-title="Song Two"
+      data-artist="Performed by Din"
+      data-number="02">
+
+      <div class="song-cover cover-two">
+        <span>02</span>
+        <div class="cover-symbol">♡</div>
+      </div>
+
+      <div class="song-details">
+        <h3>Song Two</h3>
+        <p>Performed by Din</p>
+      </div>
+
+      <span class="select-indicator">SELECT SONG</span>
+    </button>
+
+
+    <button class="song-item"
+      data-song="assets/audio/song-3.mp3"
+      data-title="Song Three"
+      data-artist="Performed by Din"
+      data-number="03">
+
+      <div class="song-cover cover-three">
+        <span>03</span>
+        <div class="cover-symbol">✦</div>
+      </div>
+
+      <div class="song-details">
+        <h3>Song Three</h3>
+        <p>Performed by Din</p>
+      </div>
+
+      <span class="select-indicator">SELECT SONG</span>
+    </button>
+
+  </div>
+
+
+  <!-- Selected Song Player -->
+  <div class="music-player">
+
+    <div class="player-top">
+      <div class="player-disc" id="playerDisc">♫</div>
+
+      <div class="player-info">
+        <span class="now-playing">NOW PLAYING</span>
+        <h3 id="currentSongTitle">Song One</h3>
+        <p id="currentSongArtist">Performed by Din</p>
+      </div>
+    </div>
+
+    <audio id="mySong" controls preload="metadata">
+      <source src="assets/audio/song-1.mp3" type="audio/mpeg">
+      Your browser does not support audio.
+    </audio>
+
+    <p class="player-note">
+      A little melody, made with love ♡
+    </p>
+
+  </div>
+
+</section>
+
+
+    
+<!-- VOICE MESSAGE -->
+<section class="voice-section section" id="voice">
+
+  <div class="section-label">ONE LAST THING</div>
+
+  <h2 class="section-title">
+    A Voice Just For You
+  </h2>
+
+  <p class="section-description">
+    Some words are better heard than read.
+  </p>
+
+  <div class="voice-card">
+
+    <div class="voice-icon">♫</div>
+
+    <h3>A Little Voice Note</h3>
+
+    <p>Press play and listen.</p>
+
+    <button
+      type="button"
+      class="voice-play-button"
+      id="voicePlayButton"
+      aria-controls="voiceMessage"
+      aria-label="Play voice message"
+    >
+      <span class="voice-play-symbol" aria-hidden="true">▶</span>
+      <span id="voicePlayLabel">Play voice message</span>
+    </button>
+
+    <audio
+      id="voiceMessage"
+      preload="auto"
+      playsinline
+    >
+      <source
+        src="./assets/audio/voice-message.mp3"
+        type="audio/mpeg"
+      >
+      Your browser does not support audio.
+    </audio>
+
+    <p
+      class="voice-status"
+      id="voiceStatus"
+      aria-live="polite"
+    >
+      Your voice message is ready.
+    </p>
+
+  </div>
+
+</section>
+
+
+
+    <!-- ENDING -->
+    <footer class="ending-section">
+
+      <div class="ending-star">✦</div>
+
+      <p class="ending-small">
+        A NEW YEAR, A NEW BEGINNING
+      </p>
+
+      <h2>For Eshuu</h2>
+
+      <div class="ending-line"></div>
+
+      <p class="ending-bottom">
+        Made with love by Din
+      </p>
+
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
